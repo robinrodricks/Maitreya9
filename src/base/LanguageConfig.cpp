@@ -74,7 +74,7 @@ void LanguageConfig::setLanguage( const int& language )
 
 	wxLocale::AddCatalogLookupPathPrefix( FileConfig::get()->getBinDir() );
 	//wxLocale::AddCatalogLookupPathPrefix( wxT( "../../po" ) );
-	locale->AddCatalog( wxT( "maitreya8" ));
+	locale->AddCatalog( wxT( "maitreya9" ));
 
 	wxString ss = locale->GetInfo( wxLOCALE_DECIMAL_POINT, wxLOCALE_CAT_NUMBER );
 	//printf( "LOCALE %s\n", str2char( ss ) );

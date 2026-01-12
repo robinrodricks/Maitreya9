@@ -154,7 +154,7 @@ DATA = $(dist_pkgdata_DATA)
 am__tagged_files = $(HEADERS) $(SOURCES) $(TAGS_FILES) $(LISP)
 am__DIST_COMMON = $(srcdir)/Makefile.in
 DISTFILES = $(DIST_COMMON) $(DIST_SOURCES) $(TEXINFOS) $(EXTRA_DIST)
-pkgdatadir = ${datarootdir}/maitreya8/dasas
+pkgdatadir = ${datarootdir}/maitreya9/dasas
 ACLOCAL = @ACLOCAL@
 AMTAR = @AMTAR@
 AM_DEFAULT_VERBOSITY = @AM_DEFAULT_VERBOSITY@
@@ -299,8 +299,13 @@ target_alias = @target_alias@
 top_build_prefix = @top_build_prefix@
 top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
-EXTRA_DIST = *.json
-dist_pkgdata_DATA = *.json
+JSON_FILES = BphsVimsottariJupiter.json BphsVimsottariKetu.json BphsVimsottariMahadasas.json \
+	BphsVimsottariMars.json BphsVimsottariMercury.json BphsVimsottariMoon.json \
+	BphsVimsottariRahu.json BphsVimsottariSaturn.json BphsVimsottariSun.json \
+	BphsVimsottariVenus.json JatakaParijataCh18.json PhalaDeepikaVimsottariAntardasas.json
+
+EXTRA_DIST = $(JSON_FILES)
+dist_pkgdata_DATA = $(JSON_FILES)
 all: all-am
 
 .SUFFIXES:

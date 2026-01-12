@@ -239,7 +239,7 @@ VedicChartDisplayConfig::VedicChartDisplayConfig()
 	showRetro = true;
 	showPlanetColors = true;
 
-	indianChartType = VCT_SOUTH;
+	indianChartType = VCT_NORTH;
 	centerInfoType = VCC_NAME_SIGNIFICATION;
 	northIndianSignDisplayType = VCN_NUMBER;
 	southIndianAscendantMarkup = 0;

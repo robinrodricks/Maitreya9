@@ -88,9 +88,9 @@ PRE_UNINSTALL = :
 POST_UNINSTALL = :
 build_triplet = @build@
 host_triplet = @host@
-@USE_SWE_BUILTIN_TRUE@am__append_1 = -I../swe
+@USE_SWE_BUILTIN_TRUE@am__append_1 = -I$(srcdir)/../swe
 @USE_SWE_BUILTIN_FALSE@am__append_2 = $(LIBSWE_CFLAGS)
-@USE_WXSQLITE_BUILTIN_TRUE@am__append_3 = -I../wxsqlite3
+@USE_WXSQLITE_BUILTIN_TRUE@am__append_3 = -I$(srcdir)/../wxsqlite3
 @USE_WXSQLITE_BUILTIN_FALSE@am__append_4 = $(WXSQLITE3_CFLAGS)
 subdir = src/base
 ACLOCAL_M4 = $(top_srcdir)/aclocal.m4
@@ -347,7 +347,7 @@ top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
 
 # Remove this when gimp writes xpm like const *char
-AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I../pics -I../wxJSON $(am__append_1) \
+AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I$(srcdir)/../pics -I$(srcdir)/../wxJSON $(am__append_1) \
 	$(am__append_2) $(am__append_3) $(am__append_4) \
 	-Wno-write-strings
 noinst_LIBRARIES = libmaitreya_base.a

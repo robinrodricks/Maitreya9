@@ -1,0 +1,9 @@
+# Build artifacts
+build/
+*.dmg
+*.o
+*.a
+.DS_Store
+maitreya8-mac-*/
+maitreya9-mac-*/
+Maitreya9.app

@@ -1,4 +1,4 @@
-pkgdatadir = ${datarootdir}/maitreya8/atlas
+pkgdatadir = ${datarootdir}/maitreya9/atlas
 
 EXTRA_DIST = import_geoname.py db_ddl.sql readme.txt
 

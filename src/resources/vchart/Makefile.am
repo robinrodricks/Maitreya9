@@ -1,4 +1,4 @@
-pkgdatadir = ${datarootdir}/maitreya8/vchart
+pkgdatadir = ${datarootdir}/maitreya9/vchart
 
 dist_pkgdata_DATA = 10vedic.json
 

@@ -576,10 +576,10 @@ void MaitreyaTextclient::run( int argc, wxChar **argv )
 	wxDisableAsserts();
 #endif
 
-	// TODO ugly and not working for non standard installations e.g. in /opt/maitreya8
+	// TODO ugly and not working for non standard installations e.g. in /opt/maitreya9
 	wxString basedir = wxT( "." );
-	if ( ! wxDir::Exists( wxT( "../resources/yogas" ))) basedir = wxT( "/usr/local/share/maitreya8" );
-	if ( ! wxDir::Exists( basedir )) basedir = wxT( "/usr/share/maitreya8" );
+	if ( ! wxDir::Exists( wxT( "../resources/yogas" ))) basedir = wxT( "/usr/local/share/maitreya9" );
+	if ( ! wxDir::Exists( basedir )) basedir = wxT( "/usr/share/maitreya9" );
 
 	wxLog::SetLogLevel( wxLOG_Error );
 	FileConfig::get()->init( basedir );

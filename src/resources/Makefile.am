@@ -1,6 +1,6 @@
 SUBDIRS = dasas yogas wchart vchart print mview 
 
-pkgdatadir = ${datarootdir}/maitreya8
+pkgdatadir = ${datarootdir}/maitreya9
 
 dist_pkgdata_DATA = sheet.json
 

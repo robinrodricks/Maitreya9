@@ -193,8 +193,8 @@ const wxString getApplicationVersion();
 #define UINT_FOR_OUTSIDE UINT_MAX - 2
 #define UINT_FOR_NOT_SET UINT_MAX - 3
 
-#define APP_NAME wxT( "maitreya8" )
-#define CONFIG_DIR_NAME wxT( "maitreya-8.0" )
+#define APP_NAME wxT( "maitreya9" )
+#define CONFIG_DIR_NAME wxT( "maitreya-9.0" )
 #define VENDOR_NAME wxT( "Saravali" )
 #define GUI_APP_NAME wxT( "Maitreya" )
 #define SYMBOL_FONT_NAME wxT( "Saravali" )

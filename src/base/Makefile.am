@@ -1,14 +1,14 @@
 
-AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I../pics -I../wxJSON
+AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I$(srcdir)/../pics -I$(srcdir)/../wxJSON
 
 if USE_SWE_BUILTIN
-AM_CPPFLAGS += -I../swe
+AM_CPPFLAGS += -I$(srcdir)/../swe
 else
 AM_CPPFLAGS += $(LIBSWE_CFLAGS)
 endif !USE_SWE_BUILTIN
 
 if USE_WXSQLITE_BUILTIN
-AM_CPPFLAGS += -I../wxsqlite3
+AM_CPPFLAGS += -I$(srcdir)/../wxsqlite3
 else
 AM_CPPFLAGS += $(WXSQLITE3_CFLAGS)
 endif !USE_WXSQLITE_BUILTIN

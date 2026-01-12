@@ -111,7 +111,7 @@ bool MaitreyaApp::OnInit()
 	if ( argc <= 1 )
 	{
 		printf( "WARN: missing parameter for datadir, assuming '..'\n" );
-		printf( "Please call shell script wrapper 'maitreya8' from the same directory\n" );
+		printf( "Please call shell script wrapper 'maitreya9' from the same directory\n" );
 	}
 	else
 	{
