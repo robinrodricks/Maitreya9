@@ -1,4 +1,4 @@
-pkgdatadir = ${datarootdir}/maitreya8/fonts
+pkgdatadir = ${datarootdir}/maitreya9/fonts
 
 EXTRA_DIST = Saravali.ttf 
 

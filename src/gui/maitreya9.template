@@ -1,9 +1,9 @@
 #!/bin/sh
 #
-#  Startup wrapper for maitreya8.bin
+#  Startup wrapper for maitreya9.bin
 #
 #  Hint:
-#  Script maitreya8 is generated from maitreya8.template by Makefile
+#  Script maitreya9 is generated from maitreya9.template by Makefile
 #
 
 progname=$0
@@ -17,7 +17,7 @@ then
 fi
 
 dirname=`dirname $progname`
-binary="$dirname/maitreya8.bin"
+binary="$dirname/maitreya9.bin"
 
 datarootdir="DATAROOTDIR"
 abstopbuilddir="ABSTOPBUILDDIR"
@@ -43,15 +43,15 @@ then
 	# echo "Seems to be local installation in $abstopbuilddir, setting datadir to '$localdatadir'"
 	datadir="$localdatadir"
 else
-	# echo "Seems to be regular installation in $datarootdir, setting datadir to '$datarootdir/maitreya8'"
-	datadir="$datarootdir/maitreya8"
+	# echo "Seems to be regular installation in $datarootdir, setting datadir to '$datarootdir/maitreya9'"
+	datadir="$datarootdir/maitreya9"
 fi
 
-command="$dirname/maitreya8.bin $datadir $*"
+command="$dirname/maitreya9.bin $datadir $*"
 
 echo
-echo "Maitreya 8 startup parameters are"
-echo "  Executable: $dirname/maitreya8.bin"
+echo "Maitreya 9 startup parameters are"
+echo "  Executable: $dirname/maitreya9.bin"
 echo "  Datadir:    $datadir"
 echo "  Command:    $command"
 echo

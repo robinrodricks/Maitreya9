@@ -3,9 +3,9 @@
 <plist version="0.9">
 <dict>
 	<key>CFBundleInfoDictionaryVersion</key>
-	<string>8.0</string>
+	<string>9.0</string>
 	<key>CFBundleIdentifier</key>
-	<string>Maitreya Version 8.0</string>
+	<string>Maitreya Version 9.0</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>English</string>
 	<key>CFBundleLocalizations</key>
@@ -25,9 +25,9 @@
 		<string>it</string>
 	</array>
 	<key>CFBundleExecutable</key>
-	<string>Maitreya8</string>
+	<string>Maitreya9</string>
 	<key>CFBundleIconFile</key>
-	<string>maitreya8.icns</string>
+	<string>maitreya9.icns</string>
 	<key>CFBundleName</key>
 	<string>Maitreya</string>
 	<key>CFBundlePackageType</key>
@@ -35,13 +35,13 @@
 	<key>CFBundleSignature</key>
 	<string>????</string>
 	<key>CFBundleVersion</key>
-	<string>8.0</string>
+	<string>9.0</string>
 	<key>CFBundleShortVersionString</key>
-	<string>8.0</string>
+	<string>9.0</string>
 	<key>CFBundleGetInfoString</key>
-	<string>Maitreya8.0</string>
+	<string>Maitreya 9.0</string>
 	<key>CFBundleLongVersionString</key>
-	<string>Maitreya 8.0</string>
+	<string>Maitreya 9.0</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>Copyright 2002-2016 Martin Pettau</string>
 	<key>LSRequiresCarbon</key>

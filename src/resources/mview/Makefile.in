@@ -154,7 +154,7 @@ DATA = $(dist_pkgdata_DATA)
 am__tagged_files = $(HEADERS) $(SOURCES) $(TAGS_FILES) $(LISP)
 am__DIST_COMMON = $(srcdir)/Makefile.in
 DISTFILES = $(DIST_COMMON) $(DIST_SOURCES) $(TEXINFOS) $(EXTRA_DIST)
-pkgdatadir = ${datarootdir}/maitreya8/mview
+pkgdatadir = ${datarootdir}/maitreya9/mview
 ACLOCAL = @ACLOCAL@
 AMTAR = @AMTAR@
 AM_DEFAULT_VERBOSITY = @AM_DEFAULT_VERBOSITY@
@@ -299,8 +299,10 @@ target_alias = @target_alias@
 top_build_prefix = @top_build_prefix@
 top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
-EXTRA_DIST = *.json
-dist_pkgdata_DATA = *.json
+JSON_FILES = multipleview.json
+
+EXTRA_DIST = $(JSON_FILES)
+dist_pkgdata_DATA = $(JSON_FILES)
 all: all-am
 
 .SUFFIXES:

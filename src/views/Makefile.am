@@ -1,5 +1,5 @@
 
-AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I../gui -I../base -I../jyotish -I../dialogs
+AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I$(srcdir)/../gui -I$(srcdir)/../base -I$(srcdir)/../jyotish -I$(srcdir)/../dialogs
 
 noinst_LIBRARIES = libmaitreya_views.a
 

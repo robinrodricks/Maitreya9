@@ -102,7 +102,7 @@ void FileConfig::init( wxString s )
 	dasadir = resourcedir + DASA_DIR_NAME;
 	if ( ! dasadir.EndsWith( separator )) dasadir += separator;
 
-	prepareConfigDir(); // make dir ~/.maitreya8 and populate it with files (if not present)
+	prepareConfigDir(); // make dir ~/.maitreya9 and populate it with files (if not present)
 	licensefile = datadir + LICENSE_FILE_NAME;
 
 	// Try and error

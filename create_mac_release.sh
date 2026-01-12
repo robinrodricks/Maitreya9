@@ -4,11 +4,11 @@
 
 version=`grep AC_INIT configure.ac | sed "s/.*, //g;s/)//g"`
 
-dmgfile="maitreya8-${version}.dmg"
+dmgfile="maitreya9-${version}.dmg"
 
-appname=Maitreya8.app
+appname=Maitreya9.app
 
-basedir="maitreya8-mac-${version}"
+basedir="maitreya9-mac-${version}"
 appdir="${basedir}/${appname}"
 
 contentsdir="${appdir}/Contents"
@@ -50,7 +50,15 @@ create_targetdir()
 	mkdir -p ${macosdir}
 	mkdir -p ${resourcesdir}
 
-	cp src/gui/maitreya8.bin $macosdir/Maitreya8
+	# Check for binary in build directory (out-of-source build) or src directory (in-source build)
+	if [[ -f build/src/gui/maitreya9.bin ]]; then
+		cp build/src/gui/maitreya9.bin $macosdir/Maitreya9
+	elif [[ -f src/gui/maitreya9.bin ]]; then
+		cp src/gui/maitreya9.bin $macosdir/Maitreya9
+	else
+		echo "FATAL: maitreya9.bin not found. Please build the project first."
+		exit 1
+	fi
 	cp MacOS/Info.plist $contentsdir
 	cp MacOS/PkgInfo $contentsdir
 	cp MacOS/readme_macos.txt $basedir
@@ -60,7 +68,7 @@ create_targetdir()
 	do
 		echo -n " $l"
 		mkdir -p $resourcesdir/$l
-		cp po/$l.gmo $resourcesdir/$l/maitreya8.mo
+		cp po/$l.gmo $resourcesdir/$l/maitreya9.mo
 	done
 	echo " done."
 
@@ -73,7 +81,7 @@ create_targetdir()
 	mkdir -p $resourcesdir/fonts
 	cp -r src/fonts/Saravali.ttf $resourcesdir/fonts
 	cd $basedir
-	ln -fs Maitreya8.app/Contents/Resources/fonts/Saravali.ttf 
+	ln -fs Maitreya9.app/Contents/Resources/fonts/Saravali.ttf 
 	cd -
 
 	cp COPYING $resourcesdir

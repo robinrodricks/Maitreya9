@@ -154,7 +154,7 @@ DATA = $(dist_pkgdata_DATA) $(logopic_DATA)
 am__tagged_files = $(HEADERS) $(SOURCES) $(TAGS_FILES) $(LISP)
 am__DIST_COMMON = $(srcdir)/Makefile.in
 DISTFILES = $(DIST_COMMON) $(DIST_SOURCES) $(TEXINFOS) $(EXTRA_DIST)
-pkgdatadir = ${datarootdir}/maitreya8/pics
+pkgdatadir = ${datarootdir}/maitreya9/pics
 ACLOCAL = @ACLOCAL@
 AMTAR = @AMTAR@
 AM_DEFAULT_VERBOSITY = @AM_DEFAULT_VERBOSITY@
@@ -300,11 +300,11 @@ top_build_prefix = @top_build_prefix@
 top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
 EXTRA_DIST = *.xpm xpm/*
-dist_pkgdata_DATA = logo.jpg madera.jpg maitreya8.png maitreya8.icns maitreya8.ico \
+dist_pkgdata_DATA = logo.jpg madera.jpg maitreya9.png maitreya9.icns maitreya9.ico \
 	marble.jpg piebald.png rainbow.png stars.jpg 
 
 logopicdir = $(datarootdir)/pixmaps
-logopic_DATA = maitreya8.png
+logopic_DATA = maitreya9.png
 all: all-am
 
 .SUFFIXES:

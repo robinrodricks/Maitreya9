@@ -1,25 +1,25 @@
 
-AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I../base -I../wxJSON
+AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I$(srcdir)/../base -I$(srcdir)/../wxJSON
 
-bin_PROGRAMS = maitreya8t
-maitreya8t_SOURCES = textclient.cpp
+bin_PROGRAMS = maitreya9t
+maitreya9t_SOURCES = textclient.cpp
 
-maitreya8t_LDADD = libjyotish.a ../base/libmaitreya_base.a ../wxJSON/libmaitreya_wxJSON.a
+maitreya9t_LDADD = libjyotish.a ../base/libmaitreya_base.a ../wxJSON/libmaitreya_wxJSON.a
 
 if USE_SWE_BUILTIN
-maitreya8t_LDADD += ../swe/libswe.a
-# maitreya8t_LDADD += ../swe/libswe.la
+maitreya9t_LDADD += ../swe/libswe.a
+# maitreya9t_LDADD += ../swe/libswe.la
 else
-maitreya8t_LDADD += $(LIBSWE_LIBS)
+maitreya9t_LDADD += $(LIBSWE_LIBS)
 endif !USE_SWE_BUILTIN
 
 if USE_WXSQLITE_BUILTIN
-maitreya8t_LDADD += ../wxsqlite3/libmaitreya_wxsqlite3.a
+maitreya9t_LDADD += ../wxsqlite3/libmaitreya_wxsqlite3.a
 else
-maitreya8t_LDADD += $(WXSQLITE3_LIBS)
+maitreya9t_LDADD += $(WXSQLITE3_LIBS)
 endif !USE_WXSQLITE_BUILTIN
 
-maitreya8t_LDADD += $(WX_LIBS)
+maitreya9t_LDADD += $(WX_LIBS)
 
 BUILT_SOURCES = MdlParser.hh 
 

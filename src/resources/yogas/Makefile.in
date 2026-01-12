@@ -154,7 +154,7 @@ DATA = $(dist_pkgdata_DATA)
 am__tagged_files = $(HEADERS) $(SOURCES) $(TAGS_FILES) $(LISP)
 am__DIST_COMMON = $(srcdir)/Makefile.in
 DISTFILES = $(DIST_COMMON) $(DIST_SOURCES) $(TEXINFOS) $(EXTRA_DIST)
-pkgdatadir = ${datarootdir}/maitreya8/yogas
+pkgdatadir = ${datarootdir}/maitreya9/yogas
 ACLOCAL = @ACLOCAL@
 AMTAR = @AMTAR@
 AM_DEFAULT_VERBOSITY = @AM_DEFAULT_VERBOSITY@
@@ -299,8 +299,14 @@ target_alias = @target_alias@
 top_build_prefix = @top_build_prefix@
 top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
-EXTRA_DIST = *.json
-dist_pkgdata_DATA = *.json
+JSON_FILES = 10AscendantMantreswar.json 15NabhasaSaravali.json 16LunarSaravali.json \
+	20HousesSaravali.json 21HousesMantreswar.json 25LordshipParasara.json \
+	30SunSaravali.json 31MoonSaravali.json 32MarsSaravali.json 33MercurySaravali.json \
+	34JupiterSaravali.json 35VenusSaravali.json 36SaturnSaravali.json \
+	40UpagrahasParasara.json 41NakshtrasBrihatJataka.json 50ConjunctionsSaravali.json
+
+EXTRA_DIST = $(JSON_FILES)
+dist_pkgdata_DATA = $(JSON_FILES)
 all: all-am
 
 .SUFFIXES:

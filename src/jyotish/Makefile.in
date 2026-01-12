@@ -89,9 +89,9 @@ PRE_UNINSTALL = :
 POST_UNINSTALL = :
 build_triplet = @build@
 host_triplet = @host@
-bin_PROGRAMS = maitreya8t$(EXEEXT)
+bin_PROGRAMS = maitreya9t$(EXEEXT)
 @USE_SWE_BUILTIN_TRUE@am__append_1 = ../swe/libswe.a
-# maitreya8t_LDADD += ../swe/libswe.la
+# maitreya9t_LDADD += ../swe/libswe.la
 @USE_SWE_BUILTIN_FALSE@am__append_2 = $(LIBSWE_LIBS)
 @USE_WXSQLITE_BUILTIN_TRUE@am__append_3 = ../wxsqlite3/libmaitreya_wxsqlite3.a
 @USE_WXSQLITE_BUILTIN_FALSE@am__append_4 = $(WXSQLITE3_LIBS)
@@ -140,13 +140,13 @@ am_libjyotish_a_OBJECTS = ArabicParts.$(OBJEXT) Ashtakavarga.$(OBJEXT) \
 libjyotish_a_OBJECTS = $(am_libjyotish_a_OBJECTS)
 am__installdirs = "$(DESTDIR)$(bindir)"
 PROGRAMS = $(bin_PROGRAMS)
-am_maitreya8t_OBJECTS = textclient.$(OBJEXT)
-maitreya8t_OBJECTS = $(am_maitreya8t_OBJECTS)
+am_maitreya9t_OBJECTS = textclient.$(OBJEXT)
+maitreya9t_OBJECTS = $(am_maitreya9t_OBJECTS)
 am__DEPENDENCIES_1 =
 @USE_SWE_BUILTIN_FALSE@am__DEPENDENCIES_2 = $(am__DEPENDENCIES_1)
 @USE_WXSQLITE_BUILTIN_FALSE@am__DEPENDENCIES_3 =  \
 @USE_WXSQLITE_BUILTIN_FALSE@	$(am__DEPENDENCIES_1)
-maitreya8t_DEPENDENCIES = libjyotish.a ../base/libmaitreya_base.a \
+maitreya9t_DEPENDENCIES = libjyotish.a ../base/libmaitreya_base.a \
 	../wxJSON/libmaitreya_wxJSON.a $(am__append_1) \
 	$(am__DEPENDENCIES_2) $(am__append_3) $(am__DEPENDENCIES_3) \
 	$(am__DEPENDENCIES_1)
@@ -204,8 +204,8 @@ AM_V_CCLD = $(am__v_CCLD_@AM_V@)
 am__v_CCLD_ = $(am__v_CCLD_@AM_DEFAULT_V@)
 am__v_CCLD_0 = @echo "  CCLD    " $@;
 am__v_CCLD_1 = 
-SOURCES = $(libjyotish_a_SOURCES) $(maitreya8t_SOURCES)
-DIST_SOURCES = $(libjyotish_a_SOURCES) $(maitreya8t_SOURCES)
+SOURCES = $(libjyotish_a_SOURCES) $(maitreya9t_SOURCES)
+DIST_SOURCES = $(libjyotish_a_SOURCES) $(maitreya9t_SOURCES)
 am__can_run_installinfo = \
   case $$AM_UPDATE_INFO_DIR in \
     n|no|NO) false;; \
@@ -377,9 +377,9 @@ target_alias = @target_alias@
 top_build_prefix = @top_build_prefix@
 top_builddir = @top_builddir@
 top_srcdir = @top_srcdir@
-AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I../base -I../wxJSON
-maitreya8t_SOURCES = textclient.cpp
-maitreya8t_LDADD = libjyotish.a ../base/libmaitreya_base.a \
+AM_CPPFLAGS = $(WX_CPPFLAGS) -I. -I$(srcdir)/../base -I$(srcdir)/../wxJSON
+maitreya9t_SOURCES = textclient.cpp
+maitreya9t_LDADD = libjyotish.a ../base/libmaitreya_base.a \
 	../wxJSON/libmaitreya_wxJSON.a $(am__append_1) $(am__append_2) \
 	$(am__append_3) $(am__append_4) $(WX_LIBS)
 BUILT_SOURCES = MdlParser.hh 
@@ -486,9 +486,9 @@ uninstall-binPROGRAMS:
 clean-binPROGRAMS:
 	-test -z "$(bin_PROGRAMS)" || rm -f $(bin_PROGRAMS)
 
-maitreya8t$(EXEEXT): $(maitreya8t_OBJECTS) $(maitreya8t_DEPENDENCIES) $(EXTRA_maitreya8t_DEPENDENCIES) 
-	@rm -f maitreya8t$(EXEEXT)
-	$(AM_V_CXXLD)$(CXXLINK) $(maitreya8t_OBJECTS) $(maitreya8t_LDADD) $(LIBS)
+maitreya9t$(EXEEXT): $(maitreya9t_OBJECTS) $(maitreya9t_DEPENDENCIES) $(EXTRA_maitreya9t_DEPENDENCIES) 
+	@rm -f maitreya9t$(EXEEXT)
+	$(AM_V_CXXLD)$(CXXLINK) $(maitreya9t_OBJECTS) $(maitreya9t_LDADD) $(LIBS)
 
 mostlyclean-compile:
 	-rm -f *.$(OBJEXT)
